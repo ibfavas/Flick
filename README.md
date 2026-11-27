@@ -1,64 +1,49 @@
 # Flick
 
-Draw a lightning bolt to turn on the flashlight, an **M** to call Mum, or a spiral to open your music app. You choose what each shape means. Flick recognises your gestures on your Android device.
-
-https://github.com/user-attachments/assets/b2c29a7a-292b-46d5-abea-824a9c4deda1
+Flick is a gesture launcher for Android. Draw a shape, choose what it opens, and you’ve made a shortcut in your own handwriting. Flick recognises the shape on your phone.
 
 [![Download Flick for Android](assets/download-button.svg)](https://github.com/ibfavas/Flick/releases/latest/download/flick.apk)
 
-**v2.0.0** · Android 8.0 and later · [Release notes and previous downloads](https://github.com/ibfavas/Flick/releases)
+**Android 8.0 and up** · [What’s new in v2.0.0](https://github.com/ibfavas/Flick/releases/tag/v2.0.0) · [Previous releases](https://github.com/ibfavas/Flick/releases)
 
-[🚀 Get started](#your-first-gesture) · [🎯 Explore features](#what-can-i-launch) · [✍️ Drawing pads](#drawing-pads) · [🧠 Recognition](#how-recognition-works) · [🎨 Customisation](#make-it-yours) · [📦 Backups](#back-up-your-gestures) · [❓ FAQ](#common-questions)
+🎬 **From a doodle to a flashlight.** Here’s how to set up a lightning bolt and use it to turn on the light.
+
+https://github.com/user-attachments/assets/b2c29a7a-292b-46d5-abea-824a9c4deda1
+
+[🚀 Try it](#your-first-gesture) · [🎯 What you can launch](#what-can-i-launch) · [🧠 How recognition works](#how-recognition-works) · [🎨 Customise Flick](#make-it-yours) · [❓ FAQ](#common-questions)
 
 ## Your first gesture
 
-1. Open **Home → Apps**, tap **+** and draw a shape you can repeat comfortably.
-2. Give it a name, pick an installed app and save it. One sample is enough to get started. You can add two more in the empty sample slots.
-3. Add the Flick tile to Android's Quick Settings or place a Flick widget on your home screen. Tap it to open the drawing pad.
-4. Draw the shape and lift your finger. The target icon and name appear at the top, an accent wave sweeps up the pad, and your app opens.
+To make the shortcut from the video:
+
+1. On **Home**, choose **Actions** and tap **+**. Draw a lightning bolt with your finger.
+2. Give it a name, choose **Flashlight on**, and save it. One sample is enough. If your bolt looks a little different when you draw with your thumb, you can save that version too.
+3. Put a Flick widget on your home screen or add the Flick tile to Android’s Quick Settings. Tap either one to open the pad.
+4. Draw your bolt again. You’ll see the action’s name as a wave crosses the pad, then the flashlight comes on.
 
 ## What can I launch?
 
-| Tab | What you can bind | A gesture you could try |
-| --- | --- | --- |
-| 📱 **Apps** | An installed app | Draw a spiral to open your music player. |
-| ⚡ **Actions** | A phone control | Draw a lightning bolt to switch on the flashlight. |
-| 🌐 **Webpages** | A specific URL | Draw a wave to open your local surf forecast. |
-| 👤 **People** | A call to one person, with their contact photo or a custom icon | Draw an **M** to call Mum. |
+| Tab | Try this |
+| --- | --- |
+| 📱 **Apps** | Draw a spiral to open your music player. |
+| ⚡ **Actions** | Draw a bolt for the flashlight or a triangle to play or pause music. |
+| 🌐 **Webpages** | Draw a wave to open your local surf forecast in the browser. |
+| 👤 **People** | Draw an **M** to call Mum. Use her contact photo or pick your own icon. |
 
 <details>
-<summary>⚙️ See the full list of phone actions</summary>
+<summary>⚙️ All phone actions</summary>
 
-- **Flashlight and camera** · Turn the flashlight on, turn it off, or open the camera.
-- **Media** · Play or pause playback.
-- **Screen** · Lock the screen or take a screenshot with Flick's accessibility service.
-- **Connectivity** · Open Android's Wi-Fi or Bluetooth settings.
-- **Interruptions** · Toggle Do Not Disturb after granting Android's policy access.
+Turn the flashlight on or off, open the camera, play or pause media, lock the screen, take a screenshot, open Wi-Fi or Bluetooth settings, or toggle Do Not Disturb. Screen lock and screenshots use Flick’s accessibility service. For Do Not Disturb, Android will ask you to grant access.
 
 </details>
 
-## Drawing pads
-
-Choose your pad in **Settings → Overlay → Drawing pad style**. Leave the switch off for **Full screen** to draw across the screen, or turn it on for **Card** to draw in a floating panel over the current app.
-
-| While you draw | What happens |
-| --- | --- |
-| ✍️ Touch down | The corner guides and hint disappear. A clean stroke follows your finger in your accent colour. |
-| ✅ Flick recognises the shape | A compact “Launching” pill shows the target. The wave animation runs for 650 ms before the action starts. |
-| ↻ The first attempt misses | The stroke flashes red and clears. Draw again in the same pad. |
-| ✕ The second attempt misses | The pad closes. You can also tap **X** to dismiss it yourself. |
-
-**Haptic feedback** gives a match and a miss different vibration patterns. Switch it off in Settings to disable both vibrations.
-
 ## How recognition works
 
-Flick compares your drawing with the samples saved for your enabled gestures. You can draw a shape in one continuous line or build it from several strokes. If you draw the same shape a little differently one-handed, save that version as a second or third sample.
+Imagine you’ve saved two gestures. One is an **L**. The other starts with the same **L**, then adds a crossbar. When you lift your finger after the first stroke, Flick gives you up to **900 ms** to start the crossbar. Pause there and the **L** runs. Draw the crossbar and Flick checks the whole shape. A spiral that shares neither opening can go straight to recognition.
 
-**Lifting between strokes.** If your drawing resembles the opening strokes of a longer enabled sample, the pad gives you 900 ms to start the next stroke. This lets a short gesture and a longer one share the same beginning. Pause to launch the short gesture, or keep drawing to finish the longer one. Unrelated gestures go straight to recognition.
+Flick compares each drawing with the samples for your enabled gestures. You can save **up to three samples per gesture**. When you record a shape that resembles one you already use, Flick lets you keep it or redraw it. At launch time, the winning gesture needs a clear lead over the runner-up.
 
-**Similar shapes.** When you record a gesture that resembles an existing one, Flick warns you and lets you redraw or keep it. During recognition, a gesture must both clear the match threshold and beat the next-best gesture by a minimum margin.
-
-**Strictness and learning.** Move **Settings → General → Match strictness** towards strict for a closer match, or towards loose for more variation. Over time, successful uses give a familiar gesture a small allowance on near misses. Your recorded samples stay available for you to review and edit.
+If you want more leeway for everyday variations, move **Settings → General → Match strictness** towards loose. Move it towards strict if small differences matter to you. Successful launches also help Flick accept a slightly imperfect version of a familiar shape.
 
 <details>
 <summary>🔬 Inside the two-pass matcher</summary>
@@ -72,49 +57,50 @@ Flick compares your drawing with the samples saved for your enabled gestures. Yo
 
 </details>
 
-## Your gesture library
+## Drawing pads
 
-| Page | What you'll find |
-| --- | --- |
-| 🏠 **Home** | Counts for saved gestures, distinct target apps and uses, plus the accessibility service status. |
-| ✍️ **Gestures** | Browse the four tabs. Each row shows the drawn shape, target and sample count. Sort by creation order, A–Z or **Most used**. |
-| 📊 **Stats** | See total launches and the count for each gesture, ranked by use. |
-| 🕘 **History** | Look back at recent launches and their times. |
+The **full-screen pad** gives you room to draw. For a smaller pad over the app you’re using, turn on **Settings → Overlay → Drawing pad style** to switch to **Card**.
 
-Tap a row's play button to test its gesture. Long-press the row or tap **⋮** to edit, delete, duplicate or test it. If you delete one by mistake, tap **Undo** while the message is visible.
+In either pad, the guides disappear as soon as you touch down. A match shows the target at the top during a **650 ms** wave animation. If you miss, the stroke flashes red and clears so you can try again. A second miss closes the pad. Tap **X** any time to dismiss it yourself. Matches and misses each have their own vibration, which you can turn off under **Haptic feedback**.
 
 ## Make it yours
 
-- 🎨 **Accent colour.** Choose Lime, Emerald, Cyan, Sapphire, Amethyst, Ruby, Copper or Champagne Gold. The accent carries through the dark interface, gesture strokes, widgets and the dot over the *i* in Flick.
-- 🎚️ **Overlay controls.** Set background blur, opacity, idle timeout and stroke width. These controls sit together with the pad style switch.
-- 📲 **Widgets and tile.** Use the round **1×1** shortcut, an invisible **2×1** tap area, or the wide **3×1** widget. On the wide widget, **Draw a gesture** opens the pad and the expand button opens Flick. The Quick Settings tile opens the pad from the notification shade.
+- 🎨 **Pick an accent.** Lime, Emerald, Cyan, Sapphire, Amethyst, Ruby, Copper and Champagne Gold carry through to the controls, your strokes, the visible widgets and even the dot over the *i* in Flick.
+- 🎚️ **Adjust the pad.** In **Settings → Overlay**, change the stroke width, background blur, opacity and how long an idle pad stays open.
+- 📲 **Choose a widget.** The round **1×1** opens the pad. The invisible **2×1** gives you a tap area that leaves your wallpaper visible. On the wide **3×1**, tap **Draw a gesture** to open the pad or the expand button to open Flick itself.
+
+## Your gesture library
+
+**Home** shows how many gestures you’ve saved, how many different apps they open and how often you’ve used them. In **Gestures**, each row shows the shape, its target and the number of samples. Tap ▶ to test one, or long-press the row to edit, duplicate or delete it. The **⋮** menu has the same options. Deleted the wrong one? Tap **Undo** while the message is on screen.
+
+Sort the list by name, creation order or **Most used**. Open **📊 Stats** for totals and counts per gesture, or **🕘 History** to see what you launched and when.
 
 ## Back up your gestures
 
-**Auto backup** includes your library in Android's backup and restore when backup is enabled on your device. For a copy you can save or move yourself, export the library as JSON from Settings.
+Turn on **Auto backup** to include your library in Android’s backup and restore. This uses the backup service enabled on your device.
 
-An export includes gesture names, samples, targets, contact thumbnails and enabled states. Import merges the file into your library. It skips names you already have, ignoring case and surrounding spaces, and reports duplicate or invalid entries. Usage counts and launch history are outside the JSON export.
+For a copy you can move yourself, export a JSON file from Settings. It includes the names, drawings, targets, contact thumbnails and enabled states. Importing merges these into your library and reports duplicate names or invalid entries. Names are compared without regard to case or surrounding spaces. Usage counts and history stay on the original device when you transfer gestures this way.
 
 ## Common questions
 
 <details>
-<summary>🟢 Why does Home say “Inactive”?</summary>
+<summary>🟢 Why does Home say “Inactive” when my gestures work?</summary>
 
-The indicator shows whether Android has connected Flick's optional accessibility service. **Lock screen** and **Take screenshot** use it. Apps, webpages and contact gestures work while the indicator is inactive. Enable it under **Settings → Permissions → Accessibility service** if you use those two actions.
-
-</details>
-
-<details>
-<summary>✍️ Two gestures are easy to mix up. What can I change?</summary>
-
-Try an open zigzag for one and a closed loop for the other. A visible difference in the overall shape gives the matcher more to work with than a tiny flourish at the end. If one gesture varies naturally, edit it and record another sample in an empty slot. Each gesture holds up to three samples.
+That dot tracks Flick’s optional accessibility service. If you use **Lock screen** or **Take screenshot**, turn it on in **Settings → Permissions → Accessibility service**. App launches, webpages and contact calls work with the service off.
 
 </details>
 
 <details>
-<summary>📱 Where did contact gestures and Flows go in 2.0?</summary>
+<summary>✍️ Flick mixes up two of my gestures. What should I try?</summary>
 
-Create new direct calls in **People**. Existing WhatsApp bindings remain available under **Actions**. Version 2.0 removes Flows.
+Give the shapes a difference you can draw reliably with your thumb. An open zigzag and a closed loop are easier to tell apart than two loops with slightly different tails. If one shape varies naturally, open it and fill an empty sample slot with the way you usually draw it.
+
+</details>
+
+<details>
+<summary>📱 I’m upgrading. Where are my contact gestures and Flows?</summary>
+
+Create new call gestures in **People**. Older WhatsApp bindings are still under **Actions**. Flows were removed in 2.0.
 
 </details>
 
