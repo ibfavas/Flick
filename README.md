@@ -2,6 +2,8 @@
 
 Draw a lightning bolt to turn on the flashlight, an **M** to call Mum, or a spiral to open your music app. You choose what each shape means. Flick recognises your gestures on your Android device.
 
+https://github.com/user-attachments/assets/b2c29a7a-292b-46d5-abea-824a9c4deda1
+
 [![Download Flick for Android](assets/download-button.svg)](https://github.com/ibfavas/Flick/releases/latest/download/flick.apk)
 
 **v2.0.0** · Android 8.0 and later · [Release notes and previous downloads](https://github.com/ibfavas/Flick/releases)
